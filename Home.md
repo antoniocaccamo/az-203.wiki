@@ -13,6 +13,8 @@ Here are some official Microsoft websites that you really should bookmark when s
 
 ## Virtual Machines
 
+[Virtual machine notes](Virtual%20Machines.md)
+
 ## Azure Batch Services
 
 ## Containerized Solutions
